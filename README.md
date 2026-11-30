@@ -7,7 +7,7 @@
 <br />
 
 <a href="https://github.com/artvfv"><img src="https://img.shields.io/badge/GitHub-artvfv-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/artvfv/"><img src="https://img.shields.io/badge/LinkedIn-Arthur%20Videres-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/arthurvideres/"><img src="https://img.shields.io/badge/LinkedIn-Arthur%20Videres-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:arthur.vvideres@gmail.com"><img src="https://img.shields.io/badge/E--mail-arthur.vvideres@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
 <a href="https://artvfv.github.io/pag1/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-GitHub%20Pages-22D3EE?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" /></a>
 
